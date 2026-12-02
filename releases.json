@@ -745,5 +745,26 @@
     "released": "2026-11-30",
     "notes": "",
     "download_url": "https://github.com/songxou0909/AmyloidModifier/releases/download/v2.4.8/chimerax_amyloidmodifier-2.4.8-py3-none-any.whl"
+  },
+  {
+    "version": "2.4.9",
+    "filename": "chimerax_amyloidmodifier-2.4.9-py3-none-any.whl",
+    "bytes": 1299460,
+    "sha256": "da00dd38d617a7b26bf4cb9c6d1325aca4a16e1a5ba2ab59d605376c26ae6d30",
+    "md5": "fc3d90a32b4c1623ae8954ad9579e5ed",
+    "python_files": [
+      "chimerax/amyloidmodifier/__init__.py",
+      "chimerax/amyloidmodifier/tool.py"
+    ],
+    "compiled_files": [],
+    "license_files": [],
+    "requires_dist": [
+      "ChimeraX-Core~=1.0",
+      "gemmi<0.8,>=0.7.4",
+      "numpy"
+    ],
+    "released": "2026-12-02",
+    "notes": "",
+    "download_url": "https://github.com/songxou0909/AmyloidModifier/releases/download/v2.4.9/chimerax_amyloidmodifier-2.4.9-py3-none-any.whl"
   }
 ]

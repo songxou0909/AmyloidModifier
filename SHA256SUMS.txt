@@ -34,3 +34,4 @@ a3218134c3185cfacd4f069aa04d6b31bc3b83dffc4780c83f0fe331bd47093b  wheels/chimera
 22f471a2af4166e7ada6c5c53c94900de5418dc86c37ed72213147ab0895ca9f  wheels/chimerax_amyloidmodifier-2.4.6-py3-none-any.whl
 d57988a21e78670bad58366f40ff5257ea8c792c37012f1773b73f5c991d43b7  wheels/chimerax_amyloidmodifier-2.4.7-py3-none-any.whl
 f3886851be8ceaa351cd24ec56c4107af740aafc961efa1ef3cb73f90eb54842  wheels/chimerax_amyloidmodifier-2.4.8-py3-none-any.whl
+da00dd38d617a7b26bf4cb9c6d1325aca4a16e1a5ba2ab59d605376c26ae6d30  wheels/chimerax_amyloidmodifier-2.4.9-py3-none-any.whl
