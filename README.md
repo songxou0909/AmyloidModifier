@@ -72,10 +72,11 @@ The initial collection contains all 26 versions available from ToolShed on 2026-
 The initial GitHub release is a snapshot containing the whole collection; the older wheels do not each have a separate GitHub Release or Zenodo DOI. Future releases archive the growing collection and identify the latest version.
 
 <!-- WHEELS:START -->
-Latest: **2.4.12**. 40 archived wheels.
+Latest: **2.5.0**. 41 archived wheels.
 
 | Version | Released | Download |
 | --- | --- | --- |
+| 2.5.0 | 2026-12-21 | [Wheel](wheels/chimerax_amyloidmodifier-2.5.0-py3-none-any.whl) |
 | 2.4.12 | 2026-12-20 | [Wheel](wheels/chimerax_amyloidmodifier-2.4.12-py3-none-any.whl) |
 | 2.4.11 | 2026-12-19 | [Wheel](wheels/chimerax_amyloidmodifier-2.4.11-py3-none-any.whl) |
 | 2.4.10 | 2026-12-13 | [Wheel](wheels/chimerax_amyloidmodifier-2.4.10-py3-none-any.whl) |
